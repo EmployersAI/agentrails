@@ -1,0 +1,23 @@
+# Source files
+src/
+tsconfig.json
+
+# Examples and docs
+examples/
+
+# Development files
+*.test.yaml
+*.test.yml
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.git/
+.gitignore
+
+# Misc
+.DS_Store
+*.log
+
